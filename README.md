@@ -77,6 +77,17 @@
 - ระบบ **Snow AI NavBridge** ทำงานร่วมกันได้ทันทีโดยอัตโนมัติ
 - แนะนำให้เข้าไปที่ **Google Maps → Settings → BYD Sealion 7 → ปิดตัวดักนำทางของ Snow AI (NavListener)** เพื่อไม่ให้ Snow AI ส่งข้อมูลนำทางซ้ำซ้อนขึ้นหน้าปัด (คำสั่งเสียงและการสั่งค้นหา/นำทางผ่าน Snow AI ยังทำงานได้ครบ 100%)
 
+#### คำสั่ง ADB เสริม *(Optional — ไม่บังคับ)*
+ตัว APK สามารถติดตั้งผ่าน USB หรือ `adb install` ปกติและกดอนุญาตสิทธิ์บนหน้าจอรถได้ครบโดยไม่ต้องใช้คำสั่ง ADB แต่สำหรับผู้ที่เชื่อมต่อ ADB อยู่แล้ว สามารถใช้คำสั่งทางลัดต่อไปนี้ได้:
+- **เปิดสิทธิ์สวิตช์ปิด/เปิด Snow AI NavListener ใน 1 แตะ** *(หากไม่รันคำสั่งนี้ แอปจะพาเปิดหน้า Notification Access ให้กดปิดเองได้ตามปกติ)*:
+  ```bash
+  adb shell pm grant app.morphe.android.apps.maps.automotive android.permission.WRITE_SECURE_SETTINGS
+  ```
+- **ทางลัดเปิดสิทธิ์ Display over other apps (แสดงทับแอปอื่น)** แทนการกดในเมนูของรถ:
+  ```bash
+  adb shell appops set app.morphe.android.apps.maps.automotive SYSTEM_ALERT_WINDOW allow
+  ```
+
 ### หมายเหตุด้านความปลอดภัย (Safety Note)
 - แพตช์นี้เชื่อมต่อเฉพาะส่วน **การแสดงผล (Display-Only)** บนกระจกหน้า W-HUD และจอเรือนไมล์ IC เท่านั้น
 - ไม่มีการแก้ไข ดัดแปลง หรือแทรกแซงระบบขับเคลื่อน ระบบเบรก ระบบจัดการพลังงาน หรือระบบความปลอดภัย (ADAS) ของตัวรถ
@@ -155,6 +166,17 @@ Open **Google Maps → Settings → BYD Sealion 7** to configure all options:
 #### Step 4: Using with Snow AI *(Optional)*
 - **Snow AI NavBridge** compatibility works out of the box.
 - If Snow AI is installed, open **Google Maps → Settings → BYD Sealion 7** and enable **Disable Snow AI NavListener** to avoid duplicate HUD/IC updates while keeping Snow AI voice search and map control fully functional.
+
+#### Optional ADB Shortcuts *(Not Required)*
+Normal USB or `adb install` works out of the box with no special ADB commands required. If you already have ADB connected, these optional shortcuts are available:
+- **Enable 1-tap Snow AI NavListener toggle** *(without this, tapping the switch simply opens Android's Notification Access settings so you can toggle it manually)*:
+  ```bash
+  adb shell pm grant app.morphe.android.apps.maps.automotive android.permission.WRITE_SECURE_SETTINGS
+  ```
+- **Grant Display over other apps permission via ADB** instead of the head unit UI:
+  ```bash
+  adb shell appops set app.morphe.android.apps.maps.automotive SYSTEM_ALERT_WINDOW allow
+  ```
 
 ### Safety Note
 - This patch interacts strictly with **Display-Only** interfaces (W-HUD and Instrument Cluster).

@@ -1,6 +1,7 @@
 # Public release repository — documentation & releases only (no source code or binaries in Git)
 *.apk
 *.mpp
+*.pdf
 *.keystore
 *.zip
 *.log

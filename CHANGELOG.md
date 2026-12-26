@@ -1,5 +1,29 @@
 # Changelog / บันทึกการเปลี่ยนแปลง
 
+## v1.0.0.2 (2026-12-26)
+
+### 🇹🇭 ภาษาไทย
+**อัปเดตปรับปรุงความแม่นยำ W-HUD และป้ายช่องจราจรจอเล็ก IC จากการทดสอบขับจริงบน BYD Sealion 7**
+- **W-HUD เบี่ยง/ชิด ซ้าย-ขวา แม่นยำขึ้น:** แก้ปัญหาข้อความ "เบี่ยงซ้าย/ขวา", "ชิดซ้าย/ขวา", "หักศอก" แสดงเป็นลูกศรเลี้ยวปกติ
+- **ตารางไอคอน W-HUD ผ่านการยืนยันจริงครบ 19 สัญลักษณ์:**
+  - เพิ่มไอคอน **ทางบรรจบซ้าย/ขวา (`MERGE`)** คมชัดสมมาตร ไม่ดูคล้ายวงเวียน
+  - แก้ไอคอน **ถึงจุดหมาย (`DESTINATION`)** ให้เปลี่ยนเป็นหมุดจุดหมายจริงทุกครั้ง (แก้บั๊กค้างลูกศรเดิม)
+  - ปรับไอคอน **วงเวียนพวงมาลัยขวา (RHD ประเทศไทย — วนตามเข็มนาฬิกา CW)** ให้ถูกต้องทั้งหมด
+  - แก้ระยะทาง `distM` ให้ตรงกับระยะที่แสดง และกรองเฟรมว่าง `0 m` ตอนเปลี่ยนสเต็ปไม่ให้กะพริบ
+- **จอเล็ก IC หลายเลนตรงกับจอกลาง Google Maps:** อัปเกรดตัวอ่านช่องจราจรให้อ่านตรงจาก `laneGuidances` และ `LaneDirection` ของ Google Maps (แสดงทิศทางลูกศรแต่ละเลนและไฮไลต์ช่องที่แนะนำตรงตามจอกลาง)
+
+### 🇬🇧 English
+**Road-Test Accuracy Update for BYD Sealion 7 W-HUD & IC Multi-Lane Guidance**
+- **Accurate W-HUD Slight / Keep / Sharp Arrows:** Fixed slight/keep turns displaying as standard 90° turns when Google Maps reports generic `TURN`.
+- **Hardware-Verified 19-Icon W-HUD Mapping:**
+  - Updated **Merge Left/Right** to crisp symmetric merge arrows.
+  - Fixed **Destination Pin** icon sticking on previous maneuver arrow.
+  - Refined **Roundabout** icons for RHD clockwise (CW) navigation.
+  - Fixed occasional `0 m` transition frame flicker and distance sync.
+- **Exact IC Multi-Lane Signboard:** Upgraded lane parser to read directly from Google Maps `laneGuidances` / `LaneDirection` (matching both arrow direction and recommended lane highlights on the main screen).
+
+---
+
 ## v1.0.0.0 (2026-12-25)
 
 ### 🇹🇭 ภาษาไทย

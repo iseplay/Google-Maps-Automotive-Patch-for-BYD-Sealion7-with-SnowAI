@@ -3,24 +3,56 @@
 ## v1.0.0.2 (2026-12-26)
 
 ### 🇹🇭 ภาษาไทย
-**อัปเดตปรับปรุงความแม่นยำ W-HUD และป้ายช่องจราจรจอเล็ก IC จากการทดสอบขับจริงบน BYD Sealion 7**
-- **W-HUD เบี่ยง/ชิด ซ้าย-ขวา แม่นยำขึ้น:** แก้ปัญหาข้อความ "เบี่ยงซ้าย/ขวา", "ชิดซ้าย/ขวา", "หักศอก" แสดงเป็นลูกศรเลี้ยวปกติ
-- **ตารางไอคอน W-HUD ผ่านการยืนยันจริงครบ 19 สัญลักษณ์:**
-  - เพิ่มไอคอน **ทางบรรจบซ้าย/ขวา (`MERGE`)** คมชัดสมมาตร ไม่ดูคล้ายวงเวียน
-  - แก้ไอคอน **ถึงจุดหมาย (`DESTINATION`)** ให้เปลี่ยนเป็นหมุดจุดหมายจริงทุกครั้ง (แก้บั๊กค้างลูกศรเดิม)
-  - ปรับไอคอน **วงเวียนพวงมาลัยขวา (RHD ประเทศไทย — วนตามเข็มนาฬิกา CW)** ให้ถูกต้องทั้งหมด
-  - แก้ระยะทาง `distM` ให้ตรงกับระยะที่แสดง และกรองเฟรมว่าง `0 m` ตอนเปลี่ยนสเต็ปไม่ให้กะพริบ
-- **จอเล็ก IC หลายเลนตรงกับจอกลาง Google Maps:** อัปเกรดตัวอ่านช่องจราจรให้อ่านตรงจาก `laneGuidances` และ `LaneDirection` ของ Google Maps (แสดงทิศทางลูกศรแต่ละเลนและไฮไลต์ช่องที่แนะนำตรงตามจอกลาง)
+**อัปเดตแก้บั๊กและเพิ่มความสามารถใหม่จากผลทดสอบขับจริงบน BYD Sealion 7 (เทียบจาก v1.0.0.0)**
+
+#### 🛠️ รายการแก้ไขบั๊ก (Bug Fixes)
+1. **แก้ป้ายช่องจราจรจอเล็ก IC แสดงกลับรถปลอมที่เลนขวาสุดและจำนวนเลนไม่ตรงถนนจริง:**
+   - ปรับตัวอ่านช่องจราจรให้ยอมรับเฉพาะข้อมูลเลนจริงของ Google Maps (`nbb` ที่มี `laneTurns(`) และตัดข้อมูลชื่อถนน (`nbz` / `StepCue`) ออก 100% ไม่สร้างป้ายเลนปลอมอีก
+   - แก้การอ่านสถานะเลนแนะนำจาก `guidance: 0` (แทนการอ่านบูลีน `isRight` ผิดพลาด) ทำให้ไฮไลต์ช่องที่ต้องวิ่งและทิศลูกศรตรงกับจอกลาง Google Maps 100%
+   - ป้องกันป้าย 1 เลนหรือถนนที่ไม่มีเลน (แสดงเป็นโหมดลูกศร 3D ใหญ่แทน)
+2. **แก้ทิศทางลูกศรกลับรถขวา (Right U-Turn):** แยกลูกศรกลับรถซ้าย (`↶`) และกลับรถขวา (`↷`) ให้โค้งขวาลงถูกต้องสำหรับพวงมาลัยขวา
+3. **แก้ชื่อถนนยาวขาดบนป้ายจอเล็ก IC:** ย่อคำนำหน้าไทย/อังกฤษอัตโนมัติ (เช่น ตัด `เลี้ยวซ้าย เข้าสู่`, `ขับตรงไปตลอดโดยวิ่งบน`, ย่อ `ถนน → ถ.`, `ซอย → ซ.`) และเลื่อนแบบ Marquee นุ่มนวลอัตโนมัติเมื่อชื่อถนนยาวเกินกรอบ
+4. **แก้ไอคอน W-HUD เบี่ยง/ชิด ซ้าย-ขวา แสดงเป็นเลี้ยวปกติ:** แยกแยะข้อความ "เบี่ยงซ้าย/ขวา", "ชิดซ้าย/ขวา", "หักศอก" ให้ส่งไอคอนตรงท่าทางจริง
+5. **แก้ไอคอน W-HUD ค้างหรือผิดความหมาย (ผ่านการถ่ายรูปทดสอบจริงครบ 19 สัญลักษณ์):**
+   - **ทางบรรจบ (`MERGE`):** เปลี่ยนเป็นลูกศรสับเลนเข้าทางหลักคมชัด สมมาตร (ไม่คล้ายวงเวียน)
+   - **ถึงจุดหมาย (`DESTINATION`):** เปลี่ยนเป็นหมุดจุดหมายจริงทุกครั้ง (แก้บั๊กเฟิร์มแวร์ค้างลูกศรเดิม)
+   - **วงเวียนพวงมาลัยขวา (RHD ไทย — วนตามเข็มนาฬิกา CW):** ใช้รหัสวงเวียนตามเข็มที่รองรับจริงทั้งหมด
+   - **ทางออก (`OFF_RAMP`):** ใช้ลูกศรทางออกที่คมชัดชัดเจนทั้งซ้ายและขวา
+6. **แก้ระยะทาง `distM=0` และเฟรมว่างกะพริบตอนเปลี่ยนสเต็ป:** ส่งระยะทางที่ตรงกับหน้าจอและกรองเฟรมว่าง `0 m` ออกทั้งหมด
+7. **ลดสแปม `IC_RECOVER`:** เพิ่ม Cooldown และจำกัดจำนวนครั้งการฟื้นหน้าต่างบนเครื่องที่ยังไม่ได้ให้สิทธิ์ Overlay
+
+#### ✨ ฟังก์ชันใหม่ (New Features)
+- **Smart Road Shortening + Smooth CSS Marquee บนจอเล็ก IC:** ย่อชื่อถนนให้อ่านไวขณะขับ และเลื่อนอัตโนมัติเฉพาะเมื่อข้อความยาวเกินความกว้างป้าย
+- **Maneuver-Aware Multi-Lane Highlighting:** เลือกลูกศรที่ตรงกับท่าทางถัดไปในเลนแนะนำอัตโนมัติ (เช่น เลนที่ไปได้ทั้งเลี้ยวซ้ายและตรง จะแสดงลูกศรเลี้ยวซ้าย `↰` เมื่อท่าทางถัดไปคือเลี้ยวซ้าย)
+- **Hardware-Verified 19-Icon W-HUD Mapping:** ตารางไอคอน W-HUD ที่ทดสอบจริงบน BYD Sealion 7 ครบทุกท่าทาง
+- **Improved Diagnostics Logging:** เพิ่ม Auto-Chunking ป้องกันข้อความถูกตัดกลางคัน และลดความถี่ล็อกระยะทางเป็นทุก 10 วินาที
+
+---
 
 ### 🇬🇧 English
-**Road-Test Accuracy Update for BYD Sealion 7 W-HUD & IC Multi-Lane Guidance**
-- **Accurate W-HUD Slight / Keep / Sharp Arrows:** Fixed slight/keep turns displaying as standard 90° turns when Google Maps reports generic `TURN`.
-- **Hardware-Verified 19-Icon W-HUD Mapping:**
-  - Updated **Merge Left/Right** to crisp symmetric merge arrows.
-  - Fixed **Destination Pin** icon sticking on previous maneuver arrow.
-  - Refined **Roundabout** icons for RHD clockwise (CW) navigation.
-  - Fixed occasional `0 m` transition frame flicker and distance sync.
-- **Exact IC Multi-Lane Signboard:** Upgraded lane parser to read directly from Google Maps `laneGuidances` / `LaneDirection` (matching both arrow direction and recommended lane highlights on the main screen).
+**Road-Test Bugfixes & New Features on BYD Sealion 7 (since v1.0.0.0)**
+
+#### 🛠️ Bug Fixes
+1. **Fixed IC Multi-Lane Signboard False Right-Lane U-Turn & Mismatched Lane Counts:**
+   - Upgraded lane parser to strictly accept verified Google Maps `Lane` (`nbb` with `laneTurns(`) and 100% reject road-name `StepCue` (`nbz`) objects.
+   - Fixed recommended-lane detection to read `guidance: 0` (instead of misreading `isRight`), ensuring highlighted lanes and arrows match the main Google Maps screen 100%.
+   - Enforced `lanes.length >= 2` guard so 0–1 lane roads cleanly display the big 3D turn arrow.
+2. **Fixed Right U-Turn Arrow Direction:** Separated Left U-Turn (`↶`) and Right U-Turn (`↷`) SVGs so right-side U-turns curve clockwise correctly for RHD roads.
+3. **Fixed Clipped Long Road Names on IC Signboard:** Automatically strips verbose Thai/English turn prefixes and smoothly scrolls overflowing road names.
+4. **Fixed W-HUD Slight / Keep / Sharp Turns:** No longer falls back to generic 90° turn arrows when Google Maps reports `TURN`.
+5. **Fixed W-HUD Sticking / Mismatched Icons (19 Hardware-Verified Icons):**
+   - **Merge Left/Right:** Crisp symmetric merge arrows (no longer resembling a roundabout).
+   - **Destination Pin:** Switched to verified pin icon (fixed firmware sticking on previous arrow).
+   - **Roundabouts (RHD Clockwise):** Updated to verified CW roundabout icons.
+   - **Off-Ramps:** Verified crisp left/right exit arrows.
+6. **Fixed `distM=0` & Blank Transition Frames:** Synced shown distance and filtered empty `0 m` transition frames.
+7. **Reduced `IC_RECOVER` Log Spam:** Added backoff and retry cap when Overlay permission is missing.
+
+#### ✨ New Features
+- **Smart Road Shortening + Smooth CSS Marquee on IC Signboard:** Concise road labels with automatic horizontal marquee only when text overflows.
+- **Maneuver-Aware Multi-Lane Highlighting:** Automatically selects the maneuver-matching arrow glyph in multi-turn recommended lanes.
+- **Hardware-Verified 19-Icon W-HUD Map:** Empirically verified on real BYD Sealion 7 windshield HUD.
+- **Improved Diagnostics Logging:** Auto-chunking for long payloads and 10-second distance throttling.
 
 ---
 

@@ -13,6 +13,13 @@
 > **ดาวน์โหลดไฟล์ APK พร้อมติดตั้งได้จากหน้า [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)**  
 > รีโปสาธารณะนี้เผยแพร่เฉพาะเอกสารการใช้งาน คู่มือการติดตั้ง และไฟล์ APK ที่บิลด์พร้อมใช้งานในหน้า Releases เท่านั้น
 
+> [!CAUTION]
+> **ข้อจำกัดความรับผิดชอบและแจ้งการเก็บล็อก (Disclaimer & Testing Notice)**
+> - แอปพลิเคชันและแพตช์นี้พัฒนาขึ้น **เพื่อใช้งานส่วนตัวของผู้พัฒนาเอง** แต่ยินดีแบ่งปันให้ผู้ที่สนใจนำไปทดลองใช้งานได้ฟรี
+> - ผู้ใช้งานยอมรับความเสี่ยงด้วยตนเองทั้งหมด (**Use at your own risk**) ผู้พัฒนา **ไม่ขอรับผิดชอบต่อความเสียหาย ผลกระทบ หรือเหตุการณ์ใดๆ ที่อาจเกิดขึ้นตามมาทั้งสิ้น** จากการติดตั้งหรือใช้งานซอฟต์แวร์นี้ไม่ว่ากรณีใดๆ
+> - **การเก็บล็อกการทำงานช่วงทดสอบ:** ในเวอร์ชันทดสอบปัจจุบัน แอปพลิเคชันมีการเก็บบันทึกและส่งล็อกการทำงานของระบบนำทาง (เช่น สถานะการแสดงผล W-HUD, จอเรือนไมล์ IC และข้อผิดพลาดของแอป) เพื่อใช้ตรวจสอบและปรับปรุงแก้บั๊ก ทั้งนี้ผู้ใช้งานสามารถเลือกปิดการส่งล็อกออนไลน์อัตโนมัติได้ทุกเมื่อที่เมนู **Google Maps → Settings → BYD Sealion 7**
+> - โปรเจกต์นี้พัฒนาโดยชุมชนอย่างไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจาก Google, BYD, Morphe หรือ Snow AI
+
 ### ฟีเจอร์หลัก (Key Features)
 
 1. **ส่งข้อมูลนำทางขึ้นกระจกหน้า W-HUD (BYD Sealion 7)**
@@ -104,6 +111,13 @@ A customized **Google Maps Automotive (`v26.10.120003.E`, `arm64-v8a`)** build f
 > [!IMPORTANT]
 > **Download the ready-to-install signed APK from [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases).**  
 > This public repository provides documentation, installation guides, and pre-built APK releases only.
+
+> [!CAUTION]
+> **Disclaimer & Testing Notice**
+> - This project was created **primarily for the developer's own personal use** and is shared publicly for anyone who wishes to try it.
+> - **Use at your own risk:** The developer assumes **no responsibility or liability whatsoever** for any consequences, damages, malfunctions, or issues arising from installing or using this software.
+> - **Testing Diagnostics Logging:** During this testing phase, the application collects and uploads operational diagnostics logs (such as W-HUD / IC display states and app events) strictly to help identify and fix bugs. You can turn off automatic online log uploads at any time in **Google Maps → Settings → BYD Sealion 7**.
+> - This is an unofficial community project and is not affiliated with or endorsed by Google, BYD, Morphe, or Snow AI.
 
 ### Key Features
 

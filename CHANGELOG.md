@@ -3,43 +3,38 @@
 ## v1.0.0.3 (2026-12-27)
 
 ### 🇹🇭 ภาษาไทย
-**เพิ่มระบบอัปเดตออนไลน์ (Hybrid OTA), ระบบรหัสเครื่องไม่ระบุตัวตน (`SL7-XXXX-XXXX`), เมนูแจ้งบั๊กในแอป และแก้บั๊ก `IC_RECOVER`**
+**เพิ่มฟีเจอร์อัปเดตออนไลน์ในแอป, ปุ่มแจ้งปัญหาจากจอรถ และระบบรหัสผู้ทดลองใช้แบบเป็นส่วนตัว**
 
-#### ✨ ฟังก์ชันใหม่ (New Features)
-1. **ระบบอัปเดตออนไลน์ (Hybrid Online Hot-Update / OTA):**
-   - รวมปุ่ม **`อัปเดตออนไลน์ (OTA)`** ไว้ที่เดียวในหน้า Settings หลักของ Google Maps และเช็กอัปเดตอัตโนมัติจาก GitHub Releases ทุกครั้งที่เปิดแอป (ใช้ `ETag 304` ประหยัดโควต้า)
-   - เด้ง Popup แจ้งอัปเดตเฉพาะตอน **ไม่ได้นำทางอยู่** เพื่อความปลอดภัยขณะขับรถ (พร้อมปุ่ม `อัปเดตเลย` / `ไว้ทีหลัง` / `ข้ามเวอร์ชันนี้`)
-   - **Minor / Hot-Update:** อัปเดตไฟล์ตั้งค่า W-HUD, หน้าจอ IC UI และโมดูลระบบได้ทันทีโดย **ไม่ต้องติดตั้ง APK ใหม่** (แก้ข้อจำกัด BYD DiLink 5 บล็อกการติดตั้ง APK บนรถ) พร้อมตรวจลายเซ็นดิจิทัล **RSA-SHA256** และ **Boot-Loop Auto-Rollback** อัตโนมัติหากแครชตอนเปิดแอป
-   - **Major APK Update:** แจ้งเตือนชัดเจนเมื่อต้องติดตั้ง APK ใหม่ผ่าน ADB พร้อมแสดง **QR Code** ลิงก์หน้า GitHub Release ในตัว
-   - หลังอัปเดต OTA สำเร็จ จะแสดงเลขเวอร์ชันปัจจุบันใหม่ทันทีอย่างสะอาดตา
-2. **ระบบรหัสเครื่องแบบไม่ระบุตัวตน (`SL7-XXXX-XXXX`) & การลงทะเบียนผู้ทดลองใช้:**
-   - สร้างรหัสเครื่องแบบ One-way Salted SHA-256 (**ไม่เก็บข้อมูลส่วนตัว/เปราะบางใดๆ** — ไม่มี VIN, IMEI, อีเมล, เบอร์โทร หรือพิกัดส่วนตัว)
-   - สามารถแตะดูรหัสเครื่องและตั้งชื่อเล่นผู้ทดลองใช้ได้ในเมนู `Settings → BYD Sealion 7`
-3. **เมนู `🐞 รายงานปัญหา (Report Error)` ใน `BYD Sealion 7`:**
-   - กดแจ้งปัญหาได้ภายใน 2 แตะ เลือกหมวดหมู่ปัญหา + พิมพ์รายละเอียดเพิ่มเติมได้ (ไม่บังคับ) ส่งพร้อมสถานะการตั้งค่าและล็อกวินิจฉัยล่าสุด 250 บรรทัด
+#### ✨ ฟีเจอร์ใหม่
+1. **🔄 อัปเดตออนไลน์ในแอป (Online Updates):**
+   - ตรวจสอบเวอร์ชันใหม่อัตโนมัติเมื่อเปิดแอป โดยจะแจ้งเตือนเฉพาะตอนที่ **ไม่ได้นำทางอยู่** เพื่อความปลอดภัยขณะขับรถ (กดเลือก `อัปเดตเลย`, `ไว้ทีหลัง` หรือ `ข้ามเวอร์ชันนี้` ได้)
+   - กดเช็กอัปเดตด้วยตัวเองได้ทุกเมื่อที่เมนู **ตั้งค่า (Settings) → อัปเดตออนไลน์ (OTA)**
+   - รองรับการอัปเดตย่อยได้ทันทีในแอปโดยไม่ต้องติดตั้งไฟล์ใหม่ และหากเป็นอัปเดตใหญ่จะมี **QR Code** ให้สแกนดาวน์โหลดได้สะดวก
+2. **🐞 ปุ่มรายงานปัญหาจากหน้าจอรถ:**
+   - เพิ่มปุ่ม **รายงานปัญหา** ในเมนู `BYD Sealion 7` เพียงเลือกอาการที่พบแล้วกดส่ง (สามารถพิมพ์โน้ตเพิ่มได้ตามต้องการ) ช่วยให้ตรวจสอบและแก้ปัญหาได้รวดเร็วขึ้น
+3. **🆔 รหัสประจำเครื่องสำหรับผู้ทดลองใช้ (เป็นส่วนตัว 100%):**
+   - ระบบสร้างรหัสเฉพาะสำหรับแต่ละคันให้อัตโนมัติ และสามารถตั้งชื่อเล่นเองได้ในเมนู `BYD Sealion 7` (**ไม่มีการเก็บข้อมูลส่วนตัวใดๆ** เช่น เลขตัวถังรถ อีเมล เบอร์โทร หรือที่อยู่)
 
-#### 🛠️ รายการแก้ไขบั๊ก (Bug Fixes)
-- **แก้ `IC_RECOVER` ยิงซ้ำกรณีแอปอื่นยึด `focus == 2`:** เพิ่ม Cooldown 10 วินาที และจำกัดสูงสุด 3 ครั้งต่อเซสชัน
+#### 🛠️ การปรับปรุงเพิ่มเติม
+- **จอเรือนไมล์นิ่งและเสถียรขึ้น:** แก้ปัญหาหน้าจอเล็กพยายามดึงภาพซ้ำเมื่อมีการใช้งานร่วมกับแอปแผนที่อื่น
 
 ---
 
 ### 🇬🇧 English
-**Hybrid Online Hot-Update (OTA), Anonymous Device Serial (`SL7-XXXX-XXXX`), In-App Error Reporting & `IC_RECOVER` Cooldown Fix**
+**In-App Online Updates, Easy Bug Reporting from the Car Screen & Privacy-Friendly Tester ID**
 
 #### ✨ New Features
-1. **Hybrid Online Hot-Update (OTA):**
-   - Single **`Online Updates (OTA)`** entry in Google Maps' main Settings screen with automatic startup checks against GitHub Releases (using `ETag 304`).
-   - Driving-safe update popup appears only when **not actively navigating** (`Update Now` / `Later` / `Skip`).
-   - **Minor / Hot-Update:** Applies RSA-SHA256 signed W-HUD config, IC UI, and DEX updates **without reinstalling the APK** (working around BYD DiLink 5 sideloading restrictions), protected by a 10-second **Boot-Loop Auto-Rollback**.
-   - **Major APK Update:** Clearly notifies when an ADB APK install is required and renders an in-app **QR Code** to the GitHub Release page.
-   - Displays the updated current version cleanly immediately after OTA completion.
-2. **Privacy-First Anonymous Device Serial (`SL7-XXXX-XXXX`):**
-   - One-way salted SHA-256 identifier (**zero PII** — no VIN, IMEI, email, phone, or personal GPS) with optional tester nickname in `Settings → BYD Sealion 7`.
-3. **In-App `🐞 Report Error` Menu inside `BYD Sealion 7`:**
-   - 2-tap bug reporting with issue categories, optional note, current settings state, and latest 250 diagnostic log lines.
+1. **🔄 Online Updates in Settings:**
+   - Automatically checks for new versions when you open the app and only notifies you when **not actively navigating** for driving safety (`Update Now`, `Later`, or `Skip`).
+   - Check manually anytime from **Settings → Online Updates (OTA)**.
+   - Minor updates apply right inside the app without reinstalling; major updates display a handy **QR Code** to download the new installer.
+2. **🐞 In-App Report Error Button:**
+   - Added a **Report Error** button inside the `BYD Sealion 7` menu — pick an issue category and send in two taps (optional note supported) to help speed up bug fixes.
+3. **🆔 Privacy-Friendly Tester ID:**
+   - Generates a unique anonymous ID per device with an optional nickname inside `BYD Sealion 7` (**no personal data collected** — no VIN, email, phone number, or home address).
 
-#### 🛠️ Bug Fixes
-- **Fixed `IC_RECOVER` spam when another map holds `focus == 2`:** Added 10-second cooldown and max-3 retry cap per session.
+#### 🛠️ Improvements
+- **More Stable Instrument Cluster:** Reduced repeated screen refresh attempts when switching alongside other navigation apps.
 
 ---
 

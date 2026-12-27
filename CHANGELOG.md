@@ -3,28 +3,22 @@
 ## v1.0.0.4 (2026-12-27)
 
 ### 🇹🇭 ภาษาไทย
-**อัปเกรดระบบอัปเดตออนไลน์เป็นแบบอัตโนมัติในเบื้องหลัง (Silent Background OTA) ไม่รบกวนขณะขับรถ**
+**ปรับปรุงระบบอัปเดตออนไลน์ในแอปให้ลื่นไหลและสะดวกยิ่งขึ้น**
 
-#### ✨ ฟีเจอร์ใหม่และการปรับปรุง
-1. **🔄 อัปเดตย่อยอัตโนมัติในเบื้องหลัง (Silent Background OTA):**
-   - เมื่อมีการออกแพตช์ย่อยแก้บั๊ก ระบบจะดาวน์โหลดและอัปเดตให้อัตโนมัติแบบเงียบๆ **เฉพาะตอนที่ไม่ได้นำทางอยู่** ไม่เด้งหน้าต่างกวนสายตาและไม่ต้องกดยืนยันเอง
-   - แพตช์ย่อยใหม่จะรวมการแก้ไขก่อนหน้าทั้งหมดไว้ด้วยเสมอ เพื่อไม่ให้พลาดการแก้ไขแม้ข้ามรอบอัปเดต
-2. **📦 แจ้งเตือนแบบ Popup เฉพาะอัปเดตเวอร์ชันใหญ่:**
-   - หน้าต่างแจ้งเตือนอัปเดต (พร้อม QR Code) จะแสดงเฉพาะเมื่อมีการออกเวอร์ชันหลักรุ่นใหม่เท่านั้น และยังคงแสดงเฉพาะตอนที่ไม่ได้นำทางอยู่เพื่อความปลอดภัย
-3. **✅ แสดงเลขเวอร์ชันปัจจุบันสะอาดตา:** หลังอัปเดตออนไลน์เสร็จจะแสดงเลขเวอร์ชันใหม่ทันทีในหน้าตั้งค่า
+#### ✨ การปรับปรุง
+1. **🔄 ระบบอัปเดตออนไลน์ที่ราบรื่นขึ้น:** รองรับการอัปเดตข้ามหลายรอบได้ในครั้งเดียวแม้ไม่ได้เปิดแอปเป็นเวลานาน และไม่รบกวนการใช้งานขณะขับรถ
+2. **📦 แจ้งเตือนเฉพาะเวอร์ชันสำคัญ:** หน้าต่างแจ้งอัปเดต (พร้อม QR Code) จะแสดงเฉพาะเมื่อมีเวอร์ชันหลักรุ่นใหม่เท่านั้น
+3. **✅ แสดงเลขเวอร์ชันปัจจุบันชัดเจน:** อัปเดตเลขเวอร์ชันในหน้าตั้งค่าทันทีหลังอัปเดตเสร็จ
 
 ---
 
 ### 🇬🇧 English
-**Silent Background OTA Updates & Cleaner Major Release Notifications**
+**Smoother In-App Online Updates & Cleaner Version Display**
 
-#### ✨ New Features & Improvements
-1. **🔄 Silent Background Minor Updates (OTA):**
-   - Minor bugfix updates now download and apply automatically in the background **only when not actively navigating** — no popups or prompts interrupting you.
-   - Every minor OTA update is cumulative (includes all prior minor fixes) so no device ever misses a fix.
-2. **📦 Popup Prompts Only for Major Releases:**
-   - Update popups (with QR Code) now appear only for major version releases, and strictly when not actively navigating.
-3. **✅ Clean Version Display:** Immediately shows the updated current version cleanly in Settings after an OTA update.
+#### ✨ Improvements
+1. **🔄 Seamless Catch-Up Updates:** Automatically brings older builds up to the latest fixes in a single update without interrupting your drive.
+2. **📦 Major Release Notifications Only:** Update popups (with QR Code) appear only for major version releases.
+3. **✅ Clean Version Display:** Immediately shows the updated current version in Settings.
 
 ---
 

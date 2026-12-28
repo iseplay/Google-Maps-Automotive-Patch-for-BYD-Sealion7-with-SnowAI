@@ -1,5 +1,31 @@
 # Changelog / บันทึกการเปลี่ยนแปลง
 
+## v1.0.0.5 (2026-12-28)
+
+### 🇹🇭 ภาษาไทย
+**อัปเกรดแผนที่จอหน้าปัดเล็กเป็น Vector Map (ตัวอักษรตั้งตรงทุกองศา ไม่กลับหัว) พร้อมเส้นนำทาง 2 สีละเอียดทุกโค้ง**
+
+#### ✨ สิ่งใหม่และการแก้ไขบั๊ก (What's New & Bug Fixes)
+1. **🗺️ แผนที่จอหน้าปัดแบบใหม่ (Vector Map):** ตัวอักษรชื่อถนนภาษาไทยและป้ายทางหลวงหมุนตั้งตรงอ่านง่ายเสมอทุกทิศทาง (แก้ปัญหาตัวอักษรกลับหัวเมื่อขับลงทิศใต้)
+2. **🛣️ เส้นนำทาง 2 สีคมชัด ไม่ทับชื่อถนน:** เส้นทางข้างหน้าเป็นสีฟ้าสด และช่วงที่ขับผ่านมาแล้วเป็นสีเทาหม่นแบบเดียวกับจอกลาง โดยเส้นนำทางจะอยู่ใต้ชื่อถนนและป้ายหมายเลขทางหลวง ไม่บังตัวอักษรและไม่มีรอยดำทับเส้น
+3. **📍 เส้นนำทางละเอียดขึ้น แนบถนนทุกโค้ง:** ปรับความละเอียดของเส้นนำทางรอบตัวรถ (ทุก 15 เมตร) แก้ปัญหาเส้นตัดโค้งหรือลากเพี้ยนในการเดินทางระยะไกล
+4. **🎨 จัดตำแหน่งรถและโทนสีให้เหมือนจอกลาง:** จัดลูกศรตำแหน่งรถให้อยู่กึ่งกลางจอเล็กพอดี ไม่โดนตัดขอบ ซ่อนป้ายแบตเตอรี่บนจอเล็กให้ดูสะอาดตา และปรับโทนสีแผนที่โหมดกลางวัน/กลางคืนให้กลมกลืนกับ Google Maps จอหลัก
+5. **✂️ ย่อชื่อถนนที่ยาวเกินไปให้อ่านง่ายขึ้น** และรองรับการอัปเดตหน้าแผนที่ออนไลน์ในอนาคต
+
+---
+
+### 🇬🇧 English
+**Upgraded Small Cluster Live Map to Vector Map (Always-Upright Labels) & High-Resolution 2-Color Route**
+
+#### ✨ What's New & Bug Fixes
+1. **🗺️ Vector Live Map on Instrument Cluster:** Street names and highway shields stay upright at all headings (`0°–360°`), fixing upside-down labels when driving south.
+2. **🛣️ Clean 2-Color Route Below Labels:** Passed route renders in muted grey and upcoming route in vivid blue, layered strictly underneath road names and highway shields with zero overlap or dark artifacts.
+3. **📍 High-Resolution Route Around Vehicle:** Improved route geometry precision around the car (15 m intervals) for smooth alignment on curves and long trips.
+4. **🎨 Centered Layout & Day/Night Theme Parity:** Centered vehicle marker inside the small cluster window, removed EV battery clutter on the small map, and matched Day/Night map colors to the main Google Maps screen.
+5. **✂️ Improved Long Road Name Shortening** and added online live-map update support.
+
+---
+
 ## v1.0.0.4 (2026-12-27)
 
 ### 🇹🇭 ภาษาไทย

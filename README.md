@@ -55,7 +55,7 @@
 
 | รายการ | เวอร์ชันที่แนะนำ | ลิงก์ดาวน์โหลด | หมายเหตุ |
 |---|---|---|---|
-| **Google Maps Patch (APK นี้)** | `v1.0.0.2` (`arm64-v8a`) | [หน้า Releases ของรีโปนี้](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | ไฟล์ `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.2.apk` |
+| **Google Maps Patch (APK นี้)** | `v1.0.0.5` (`arm64-v8a`) | [หน้า Releases ของรีโปนี้](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | ไฟล์ `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.5.apk` |
 | **คู่มือการใช้งานฉบับ PDF (ภาษาไทย)** | `v1.0.0.2` | [ดาวน์โหลด PDF](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.2/GMapAuto-SL7-v1.0.0.2-User-Guide.pdf) | รวมคู่มือติดตั้ง, ฟีเจอร์ลิสต์, ตัวอย่างป้าย IC 3D และหน้าจอ W-HUD จริง |
 | **MicroG-RE** *(จำเป็น)* | **`7.3.0`** | [MicroG-RE 7.3.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.3.0) | เลือกไฟล์ **`microg-7.3.0-icon-arm64-v8a.apk`** (ต้องถอน MicroG รุ่นอื่นก่อนถ้ามี) |
 | **Google TTS for MicroG-RE** *(แนะนำ)* | ล่าสุด | [fangkampanat/google-tts-microg](https://github.com/fangkampanat/google-tts-microg) | สำหรับเสียงนำทางอ่านชื่อถนนภาษาไทย/อังกฤษ เมื่อเสียงออนไลน์ไม่พร้อม |

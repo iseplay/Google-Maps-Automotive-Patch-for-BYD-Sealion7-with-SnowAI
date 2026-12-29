@@ -1,5 +1,31 @@
 # Changelog / บันทึกการเปลี่ยนแปลง
 
+## v1.0.0.6 (2026-12-29)
+
+### 🇹🇭 ภาษาไทย
+**อัปเดต APK ออนไลน์ในตัวแอปได้ทันที พร้อมแก้ปัญหาเปิดแอปใหม่จอ IC ไม่โชว์, Dark Mode ตรงกับจอกลาง 100% และสตาร์ทตำแหน่งปัจจุบันทันที**
+
+#### ✨ ฟีเจอร์ใหม่และการแก้ไขบั๊ก (What's New & Bug Fixes)
+1. **🔄 อัปเดต APK ออนไลน์ในตัวแอป (`Settings → อัปเดตออนไลน์ (OTA)`):** เมื่อมีเวอร์ชันใหม่ เพียงกด **"อัปเดตเลย"** แอปจะดาวน์โหลด ตรวจลายเซ็น และติดตั้งเวอร์ชันใหม่ให้อัตโนมัติบนจอรถ (หากรถไม่ได้เปิด Local ADB จะแสดง QR Code ให้ติดตั้งด้วยตนเองแทน)
+2. **⚡ แก้ปิด-เปิดแอปใหม่แล้วจอเรือนไมล์ (IC) ไม่โชว์:** ปรับลำดับการเปิดหน้าจอและการยืนยันภาพหลังโหลดเฟรมแรก ทำให้ทั้งแผนที่สดและป้ายเลนขึ้นจอทันทีไม่ต้องกดสลับการ์ดพวงมาลัยไป-กลับ
+3. **🌙 แผนที่จอเล็กสีดำ (Dark Mode) ตรงกับหน้าจอหลัก 100%:** โหมดอัตโนมัติยึดสีตามหน้าจอหลัก Google Maps โดยตรง หากจอกลางเป็น Dark Mode จอเล็กจะเป็นพื้นสีดำเข้ม (`#111820`) ทันทีและสลับตามจอกลางแบบเรียลไทม์
+4. **📍 สตาร์ทแผนที่ที่ตำแหน่งปัจจุบันทันที:** จดจำพิกัดรถล่าสุดและดึงตำแหน่ง GPS/Fused ทันที แก้ปัญหาแผนที่แวบไปแสดงที่กลางกรุงเทพฯ ตอนเริ่ม
+5. **🛡️ แถบช่วยเปิดสิทธิ์แสดงทับแอปอื่น:** หากเครื่องยังไม่ได้เปิดสิทธิ์ *Display over other apps* จะมีแถบเตือนพร้อมปุ่มกดไปหน้าเปิดสิทธิ์ได้ทันทีในเมนู `BYD Sealion 7`
+
+---
+
+### 🇬🇧 English
+**In-App Online APK Self-Update, Fixed Blank IC on App Reopen, Main-Screen Dark Mode Parity & Instant Current Location Startup**
+
+#### ✨ What's New & Bug Fixes
+1. **🔄 In-App Online APK Self-Update:** Tap **"Update Now"** in **Settings → Online Updates (OTA)** to download, verify signature, and self-install new APK releases right on the car (falls back to QR Code if Local ADB is unavailable).
+2. **⚡ Fixed Blank IC Display on App Reopen:** Reordered presentation surface setup and added first-frame confirmation so both Live Map and Lane Signboard appear immediately without toggling cluster cards.
+3. **🌙 Main-Screen Dark Mode Parity:** Auto theme now follows Google Maps' main screen Day/Night colors directly with a deep charcoal-black palette (`#111820`).
+4. **📍 Instant Current Location on Startup:** Persists last known car position and reads fresh GPS/Fused fixes immediately, eliminating the flash at default coordinates.
+5. **🛡️ Overlay Permission Helper:** Added a quick tap-to-enable banner inside `BYD Sealion 7` settings when *Display over other apps* is missing.
+
+---
+
 ## v1.0.0.5 (2026-12-28)
 
 ### 🇹🇭 ภาษาไทย

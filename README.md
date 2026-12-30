@@ -1,6 +1,6 @@
 # Google Maps Automotive Patch for BYD Sealion 7 (Compatibility with Snow AI)
 
-> **[🇹🇭 ภาษาไทย (Thai)](#ภาษาไทย-thai)** &nbsp;|&nbsp; **[🇬🇧 English](#english)** &nbsp;|&nbsp; **[⬇️ Download APK (Releases)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)** &nbsp;|&nbsp; **[📄 คู่มือ PDF v1.0.0.6 (Thai)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.6/GMapAuto-SL7-v1.0.0.6-User-Guide.pdf)**
+> **[🇹🇭 ภาษาไทย (Thai)](#ภาษาไทย-thai)** &nbsp;|&nbsp; **[📸 ตัวอย่างหน้าจอจริง](#ตัวอย่างหน้าจอการใช้งานจริง-real-car-screenshots)** &nbsp;|&nbsp; **[🇬🇧 English](#english)** &nbsp;|&nbsp; **[⬇️ Download APK (Releases)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)** &nbsp;|&nbsp; **[📄 คู่มือ PDF v1.0.0.7 (Thai)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.7/GMapAuto-SL7-v1.0.0.7-User-Guide.pdf)**
 
 ---
 
@@ -20,6 +20,17 @@
 > - **การเก็บล็อกการทำงานช่วงทดสอบ:** ในเวอร์ชันทดสอบปัจจุบัน แอปพลิเคชันมีการเก็บบันทึกและส่งล็อกการทำงานของระบบนำทาง (เช่น สถานะการแสดงผล W-HUD, จอเรือนไมล์ IC และข้อผิดพลาดของแอป) เพื่อใช้ตรวจสอบและปรับปรุงแก้บั๊ก ทั้งนี้ผู้ใช้งานสามารถเลือกปิดการส่งล็อกออนไลน์อัตโนมัติได้ทุกเมื่อที่เมนู **Google Maps → Settings → BYD Sealion 7**
 > - โปรเจกต์นี้พัฒนาโดยชุมชนอย่างไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจาก Google, BYD, Morphe หรือ Snow AI
 
+<a id="ตัวอย่างหน้าจอการใช้งานจริง-real-car-screenshots"></a>
+### 📸 ตัวอย่างหน้าจอการใช้งานจริง (Real Car Screenshots)
+
+| 1. จอกลางนำทางจริง + จอ IC แผนที่จอเล็ก (Small Live Map) | 2. จอ IC แผนที่เต็มจอ + ป้ายนำทาง 3D & แบตเตอรี่ EV |
+| :---: | :---: |
+| ![Small Live Map & Center Screen](docs/screenshots/01_small_map_and_center.png) | ![Full Live Map + 3D TBT](docs/screenshots/02_full_map_tbt.png) |
+
+| 3. จอ IC ป้ายกำกับ 3D & ช่องจราจร (Multi-Lane Guidance) | 4. ระบบอัปเดตออนไลน์ (OTA) ถามความเห็นผู้ใช้ทุกครั้ง |
+| :---: | :---: |
+| ![3D Signboard & Multi-Lane](docs/screenshots/03_3d_signboard_lanes.png) | ![OTA User Confirmation Dialog](docs/screenshots/04_ota_confirm_popup.png) |
+
 ### ฟีเจอร์หลัก (Key Features)
 
 1. **ส่งข้อมูลนำทางขึ้นกระจกหน้า W-HUD (BYD Sealion 7)**
@@ -30,10 +41,15 @@
    - รองรับทั้ง **จอเล็ก (Small Card)** และ **เต็มจอ (Full Screen)**
    - **ป้ายลูกศร 3D (Rounded 3D Signboard):** ไอคอนลูกศร 3 มิติสีเขียวมรกตคมชัด อ่านง่าย พร้อมป้ายแสดง **% แบตเตอรี่ถึงปลายทาง (EV Arrival %)**
    - **โหมดป้ายช่องจราจรเต็มจอ (Full-Lane Signboard):** เมื่อถนนมีข้อมูลช่องจราจรจริงจาก Google Maps จะสลับแสดงป้ายช่องจราจรขนาดใหญ่ (ไฮไลต์เลนแนะนำชัดเจน รองรับสูงสุด 10 เลน) และกลับเป็นลูกศร 3D ใหญ่อัตโนมัติเมื่อถนนไม่มีป้ายเลน
-   - **แผนที่สดแบบ Vector Map บนจอ IC (ใหม่ใน `v1.0.0.5–1.0.0.6`):** ตัวอักษรชื่อถนนภาษาไทยและป้ายทางหลวงตั้งตรงอ่านง่ายทุกองศา (`0°–360°`) ไม่กลับหัวเมื่อขับลงทิศใต้, เส้นนำทางความละเอียดสูงทุก 15 ม. แยก 2 สี (ด้านหลังสีเทา / ด้านหน้าสีฟ้า) วางใต้ป้ายชื่อถนนไม่ทับตัวอักษร, สตาร์ทที่ตำแหน่งปัจจุบันทันทีไม่แวบไปกลาง กทม., และโหมดกลางวัน/กลางคืนสีดำเข้ม (`#111820`) ตรงตามหน้าจอหลัก Google Maps 100%
+   - **แผนที่สดแบบ Vector Map บนจอ IC (อัปเกรดใหม่ใน `v1.0.0.7`):**
+     - **สภาพจราจรสดบนเส้นนำทางจอ IC เล็ก:** แสดงสีส้ม/สีแดงตามสภาพจราจรจริงบนเส้นทาง
+     - **Snap-to-Route ล็อกลูกศรรถตรงกลางเส้นถนน:** ไม่เหลื่อมออกข้างทาง พร้อมจัดตำแหน่งรถอยู่ช่วง `20%` ด้านล่างเพื่อให้เห็นเส้นทางข้างหน้ากว้างขึ้น
+     - **Auto-Zoom 4 ระดับตามความเร็ว + ซูมเข้าอัตโนมัติก่อนถึงทางเลี้ยว (≤150 ม.)** และการหมุน/เลื่อนแผนที่สมูท 60fps
+     - ตัวอักษรชื่อถนนภาษาไทยตั้งตรงอ่านง่ายทุกองศา (`0°–360°`), เส้นนำทางแยก 2 สี (ด้านหลังสีเทา / ด้านหน้าสีฟ้า), ไม่มีกรอบขาวทับถนน, และโหมดกลางวัน/กลางคืนสีดำเข้มตรงตามจอกลาง 100%
    - **สลับการ์ดพวงมาลัยปลอดภัย 100%:** เปิดภาพขึ้นจอทันทีตั้งแต่เปิดแอปใหม่โดยไม่ต้องกดสลับการ์ด, ไม่รบกวนหน้าการ์ด OEM อื่นๆ ของรถ และกู้คืนอัตโนมัติเมื่อกดวนกลับมาหน้าการ์ดนำทาง
-3. **ระบบอัปเดตออนไลน์ในตัวแอป & การแจ้งปัญหา (ใหม่ใน `v1.0.0.3–1.0.0.6`)**
-   - **อัปเดตออนไลน์ (OTA) จากหน้าตั้งค่าหลัก:** เข้า **Google Maps → Settings → อัปเดตออนไลน์ (OTA)** กด **"อัปเดตเลย"** เพื่อดาวน์โหลด ตรวจสอบลายเซ็น `CN=iseplay` และติดตั้งเวอร์ชันใหม่อัตโนมัติบนจอรถผ่าน Local ADB (หากไม่ได้เปิด Local ADB จะแสดง QR Code ให้ติดตั้งเองแทน)
+3. **ระบบอัปเดตออนไลน์ (OTA) แบบถามความเห็นผู้ใช้ทุกครั้ง & การแจ้งปัญหา (อัปเกรดใหม่ใน `v1.0.0.7`)**
+   - **ถามความเห็นผู้ใช้ก่อนอัปเดตทุกครั้ง:** ทั้งการอัปเดตย่อยและแพตช์หลัก จะเด้งหน้าต่างแจ้งรายละเอียดและให้ผู้ใช้เลือก (**อัปเดตเลย / ไว้ทีหลัง / ข้ามเวอร์ชันนี้**) โดยไม่แอบอัปเดตเองและไม่เด้งรบกวนขณะขับรถนำทาง
+   - **อัปเดต APK ออนไลน์ในตัวแอป:** เข้า **Google Maps → Settings → อัปเดตออนไลน์ (OTA)** กด **"อัปเดตเลย"** เพื่อดาวน์โหลด ตรวจสอบลายเซ็น `CN=iseplay` และติดตั้งเวอร์ชันใหม่อัตโนมัติบนจอรถผ่าน Local ADB (หากไม่ได้เปิด Local ADB จะแสดง QR Code ให้ติดตั้งเองแทน)
    - **แจ้งปัญหาจากหน้าจอรถ (`Report Error`):** ส่งรายงานข้อผิดพลาดพร้อมหมวดหมู่ได้โดยตรงในเมนู `BYD Sealion 7`
    - **รหัสผู้ทดลองใช้แบบไม่ระบุตัวตน (`SL7-XXXX-XXXX`):** ไม่เก็บข้อมูลส่วนตัว (ไม่มีเลขตัวถัง, อีเมล, เบอร์โทร หรือที่อยู่) และตั้งชื่อเล่นได้เอง
 4. **ความเข้ากันได้กับ Snow AI (Compatibility with Snow AI)**
@@ -61,8 +77,8 @@
 
 | รายการ | เวอร์ชันที่แนะนำ | ลิงก์ดาวน์โหลด | หมายเหตุ |
 |---|---|---|---|
-| **Google Maps Patch (APK นี้)** | `v1.0.0.6` (`arm64-v8a`) | [หน้า Releases ของรีโปนี้](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | ไฟล์ `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.6.apk` |
-| **คู่มือการใช้งานฉบับ PDF (ภาษาไทย)** | `v1.0.0.6` | [ดาวน์โหลด PDF](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.6/GMapAuto-SL7-v1.0.0.6-User-Guide.pdf) | รวม Requirements, คู่มือติดตั้งทีละขั้น, การอัปเดตออนไลน์ และฟีเจอร์ทั้งหมด |
+| **Google Maps Patch (APK นี้)** | `v1.0.0.7` (`arm64-v8a`) | [หน้า Releases ของรีโปนี้](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | ไฟล์ `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.7.apk` |
+| **คู่มือการใช้งานฉบับ PDF (ภาษาไทย)** | `v1.0.0.7` | [ดาวน์โหลด PDF](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.7/GMapAuto-SL7-v1.0.0.7-User-Guide.pdf) | รวม Requirements, คู่มือติดตั้งทีละขั้น, การอัปเดตออนไลน์ และฟีเจอร์ทั้งหมด |
 | **MicroG-RE** *(จำเป็น)* | **`7.3.0`** | [MicroG-RE 7.3.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.3.0) | เลือกไฟล์ **`microg-7.3.0-icon-arm64-v8a.apk`** (ต้องถอน MicroG รุ่นอื่นก่อนถ้ามี) |
 | **Google TTS for MicroG-RE** *(แนะนำ)* | ล่าสุด | [fangkampanat/google-tts-microg](https://github.com/fangkampanat/google-tts-microg) | สำหรับเสียงนำทางอ่านชื่อถนนภาษาไทย/อังกฤษ เมื่อเสียงออนไลน์ไม่พร้อม |
 | **สิทธิ์ระบบที่ต้องเปิด** | — | — | **ตำแหน่งที่ตั้ง (ตลอดเวลา)**, **แสดงทับแอปอื่น (Display over other apps)**, และ **ปิด Disable Autostart** |
@@ -81,8 +97,8 @@
 1. ดาวน์โหลดและติดตั้ง **[Google TTS for MicroG-RE](https://github.com/fangkampanat/google-tts-microg)**
 2. เปิดแอปเพื่อดาวน์โหลดชุดเสียงภาษาไทย / ภาษาอังกฤษ เพื่อให้ Maps อ่านชื่อถนนภาษาไทยได้ชัดเจน
 
-#### ขั้นที่ 3: ติดตั้ง Google Maps Automotive Patch (`v1.0.0.6`)
-1. ดาวน์โหลดไฟล์ **`Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.6.apk`** จากหน้า [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)
+#### ขั้นที่ 3: ติดตั้ง Google Maps Automotive Patch (`v1.0.0.7`)
+1. ดาวน์โหลดไฟล์ **`Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.7.apk`** จากหน้า [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)
 2. ติดตั้งลงบนหน้าจอกลาง BYD Sealion 7 (ผ่าน ADB `adb install -r` หรือตัวติดตั้งที่รองรับ)
 3. เปิดแอป **Maps** และกดอนุญาตสิทธิ์ทุกอย่างที่ Android ร้องขอ (ตำแหน่งที่ตั้งตลอดเวลา, แจ้งเตือน ฯลฯ)
 4. อนุญาตสิทธิ์ **Display over other apps (แสดงทับแอปอื่น)** ให้กับ **Maps** เพื่อให้แสดงผลแผนที่/ป้ายลูกศรบนจอเรือนไมล์ IC และ Floating Window ได้แม้พับหน้าจอ Maps *(หากลืมเปิด แอปจะมีแถบเตือนพร้อมปุ่มกดเปิดให้ในเมนู `BYD Sealion 7`)*
@@ -166,8 +182,8 @@ Open **Google Maps → Settings → BYD Sealion 7** to configure all options:
 
 | Component | Recommended Version | Download Link | Notes |
 |---|---|---|---|
-| **Google Maps Patch (This APK)** | `v1.0.0.6` (`arm64-v8a`) | [GitHub Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.6.apk` |
-| **User Guide PDF (Thai)** | `v1.0.0.6` | [Download PDF](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.6/GMapAuto-SL7-v1.0.0.6-User-Guide.pdf) | Full installation steps, requirements & complete feature list |
+| **Google Maps Patch (This APK)** | `v1.0.0.7` (`arm64-v8a`) | [GitHub Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases) | `Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.7.apk` |
+| **User Guide PDF (Thai)** | `v1.0.0.7` | [Download PDF](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/download/v1.0.0.7/GMapAuto-SL7-v1.0.0.7-User-Guide.pdf) | Full installation steps, requirements & complete feature list |
 | **MicroG-RE** *(Required)* | **`7.3.0`** | [MicroG-RE 7.3.0](https://github.com/MorpheApp/MicroG-RE/releases/tag/7.3.0) | Download **`microg-7.3.0-icon-arm64-v8a.apk`** (uninstall any other MicroG first) |
 | **Google TTS for MicroG-RE** *(Recommended)* | Latest | [fangkampanat/google-tts-microg](https://github.com/fangkampanat/google-tts-microg) | Spoken street names when Google's online TTS voice is unavailable |
 | **Target Vehicle** | DiLink 5.0 (Android 11, ARM64) | — | Developed & road-tested on **BYD Sealion 7** |
@@ -184,8 +200,8 @@ Open **Google Maps → Settings → BYD Sealion 7** to configure all options:
 1. Download and install **[Google TTS for MicroG-RE](https://github.com/fangkampanat/google-tts-microg)**.
 2. Open it to download your preferred voice language packs (Thai / English) for clear spoken turn-by-turn street names.
 
-#### Step 3: Install Google Maps Automotive Patch (`v1.0.0.6`)
-1. Download **`Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.6.apk`** from [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases).
+#### Step 3: Install Google Maps Automotive Patch (`v1.0.0.7`)
+1. Download **`Google-Maps-Automotive-26.10.120003.E-SL7-v1.0.0.7.apk`** from [Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases).
 2. Install the APK on your BYD Sealion 7 head unit (via USB flash drive or ADB).
 3. Launch **Maps** and grant all requested Android permissions (Location, Notifications, etc.).
 4. Grant **Display over other apps** permission to **Maps** so the IC display and Floating Window stay active even when Maps is minimized.

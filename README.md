@@ -77,7 +77,18 @@
 
 ## 📥 ดาวน์โหลด & คู่มือการติดตั้ง / Download & User Guide
 
-- ดาวน์โหลด APK ล่าสุด, แอปเสริม YouTube / YouTube Music และคู่มือ PDF ฉบับละเอียด (ไทย/อังกฤษ) ได้ที่หน้า **[Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/latest)**
+- ดาวน์โหลด APK ล่าสุด, แอปเสริม YouTube / YouTube Music และคู่มือ PDF ฉบับละเอียด (ไทย/อังกฤษ) ได้ที่หน้า **[Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)**
+
+---
+
+## 💬 ช่องทางสอบถาม / แจ้งปัญหา (LINE OpenChat)
+
+หากมีข้อสงสัย สามารถแจ้งปัญหาหรือสอบถามได้ที่ **LINE OpenChat**:  
+👉 **[เข้าร่วม LINE OpenChat](https://line.me/ti/g2/0MhgX8D6L4VCalix27_V2RDzOesXu5RIJgvBbg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)**
+
+*Have questions or want to report an issue? Join our LINE OpenChat via the link or scan the QR code below:*
+
+<img src="docs/screenshots/v2/line_openchat_qr.png" alt="LINE OpenChat QR Code" width="220" />
 
 ---
 

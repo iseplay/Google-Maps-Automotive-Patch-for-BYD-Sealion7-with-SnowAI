@@ -1,9 +1,15 @@
 # Google Maps Automotive for BYD Sealion 7 (with Snow AI Support)
 
-> **รุ่นล่าสุด / Latest Release: `V2 (v2.0.0)`** — Google Maps Automotive `26.11.300005.E` + W-HUD + Instrument Cluster (IC) + 3D BYD Sealion 7 Icon + Morphe MicroG `8.0.1`  
 > รองรับเมนูและคำบรรยายครบทั้ง **ภาษาไทย (TH)** และ **ภาษาอังกฤษ (EN)** · *Full Thai & English UI menus included.*
 
-[![Latest Release](https://img.shields.io/github/v/release/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI?label=Latest%20Release)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/latest)
+### 📥 ดาวน์โหลดเวอร์ชันล่าสุด / Latest Releases (แยกสาย V2 / V1)
+
+| สายเวอร์ชัน / Channel | รุ่นล่าสุด / Latest | ข้อกำหนด / Requires | จุดเด่น / Highlights | ดาวน์โหลด / Download |
+|---|---|---|---|---|
+| 🟢 **V2 (แนะนำ / Recommended)** | **`v2.0.3`** | **Morphe MicroG `8.0.1`** | Maps `26.11`, W-HUD, หน้าปัด IC 3 โหมด + **ปุ่มลัด `IC` วงกลม OEM**, รถ 3 มิติ **BYD Sealion 7** ออฟไลน์ (`68.54 MB` ARM64) | [![Download V2](https://img.shields.io/badge/Download-V2%20(v2.0.3)-16a34a?style=for-the-badge)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/tag/v2.0.3) |
+| 🔵 **V1 (Legacy)** | **`v1.0.0.8`** | **MicroG `7.3.0`** | Maps `26.10`, W-HUD, หน้าปัด IC MapLibre & ป้าย 3D, แยกช่อง OTA ถาวร (`68.28 MB` ARM64) | [![Download V1](https://img.shields.io/badge/Download-V1%20(v1.0.0.8)-2563eb?style=for-the-badge)](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/tag/v1.0.0.8) |
+
+> 📦 **คู่มือ PDF (ไทย/อังกฤษ) & แอปเสริม YouTube / YouTube Music (สำหรับ V2 + MicroG `8.0.1`)**: ดาวน์โหลดได้จากหน้า **[Release v2.0.0](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases/tag/v2.0.0)** · หรือดูทั้งหมดที่ **[All Releases](https://github.com/iseplay/Google-Maps-Automotive-Patch-for-BYD-Sealion7-with-SnowAI/releases)**
 
 ---
 
@@ -32,8 +38,9 @@
 
 ---
 
-## ✨ ฟีเจอร์และความสามารถหลัก / Features (`v2.0.0`)
+## ✨ ฟีเจอร์และความสามารถหลัก / Features (`V2` — ล่าสุด `v2.0.3`)
 
+- **ปุ่มลัดสลับโหมดหน้าปัด `IC` วงกลมสไตล์ OEM บนหน้าจอหลัก** *(ใหม่ใน `v2.0.3`)*: วางเรียงใต้ปุ่ม EV ฝั่งขวา แตะเพื่อสลับวน **`แผนที่เล็ก`** → **`ป้ายเลี้ยว 3D`** → **`แผนที่เต็ม`** ได้ทันทีขณะขับรถ (เปิด/ปิดปุ่มได้ในตั้งค่า และซ่อนอัตโนมัติเมื่อปิดหน้าปัด IC)
 - **กระจกหน้า W-HUD (Windshield HUD)**: แสดงลูกศรนำทาง ระยะทาง และชื่อถนนภาษาไทยบนกระจกหน้าอัตโนมัติขณะนำทาง
 - **หน้าปัดรถหลังพวงมาลัย (Instrument Cluster / IC) ครบ 3 รูปแบบในเมนูเดียว (`HUD และหน้าปัดรถ` / `HUD and instrument cluster`)**:
   - **ป้ายเลี้ยว 3D (3D Turn Card)**: ป้ายลูกศร 3 มิติ, ลูกศรเลนถนน 3–4 เลน, หมายเลขถนน, เวลาถึงปลายทาง และ % แบตเตอรี่ (พร้อมโหมดลูกศร OEM และตัววิ่งชื่อถนนภาษาไทย)
